@@ -1,0 +1,22 @@
+GREEN NEIGHBOURHOOD SCORE
+Project type: Web-based community environmental assessment and issue reporting platform.
+
+Core workflow:
+Resident registers/logs in -> selects neighbourhood -> completes environmental survey -> system calculates Green Score -> dashboard displays score and suggestions -> resident reports environmental issues with photos -> admin reviews and updates status -> resident tracks resolution.
+
+Issue status flow:
+Submitted -> Under Review -> In Progress -> Resolved
+
+Demo admin:
+admin@green.com
+Admin@123
+
+Technology:
+HTML, CSS, JavaScript, browser localStorage.
+
+Important: This is a front-end academic prototype, not a secure production application.
+
+Enhanced activity module:
+Available activities -> Activity details -> Join activity -> My Activities -> Admin team assignment -> Resident uploads completion photo -> Admin verifies -> Green points awarded.
+
+Admin can publish activities with event date, start/end time, meeting location, capacity, points, materials and instructions. Admin can change event status to Open, In Progress or Completed. Residents see the published details and completion status. Individual work proof is separately verified by admin.
